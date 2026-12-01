@@ -1,0 +1,421 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Frontend Dasturchi</title>
+  <meta
+    name="description"
+    content="Zamonaviy frontend dasturchi va web dizayner portfoliosi."
+  />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  <script src="{% static 'js/main.js' %}" defer></script>
+</head>
+<body>
+  <div class="body-bg-image"></div>
+
+  <header class="site-header">
+    <nav class="container navbar">
+      <a href="#home" class="logo">Dasturchi.</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+        <li><a href="#about" class="nav-link">Men haqimda</a></li>
+        <li><a href="#projects" class="nav-link">Loyihalar</a></li>
+        <li><a href="#services" class="nav-link">Xizmatlar</a></li>
+        <li><a href="#contact" class="nav-link">Bog‘lanish</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Temani o'zgartirish">
+          <svg
+            class="sun-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="display: none;"
+          >
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+
+          <svg
+            class="moon-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menyuni ochish">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <h1>Salom, men<br /><span class="highlight">Azizbek</span></h1>
+          <h2>
+            <span class="typed-text"></span><span class="typed-cursor">|</span>
+          </h2>
+          <p>
+            Men foydalanuvchilar uchun qulay, tezkor va zamonaviy veb-saytlar
+            hamda web ilovalar yaratishga ixtisoslashgan mutaxassisman.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary">Loyihalarim</a>
+            <a href="#contact" class="btn btn-outline">Bog‘lanish</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-img-box">
+            <div class="glow-effect"></div>
+            <img
+              src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=800&auto=format&fit=crop"
+              alt="Azizbek Dasturchi"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title reveal">Men haqimda</h2>
+        <p class="section-subtitle reveal">Qisqacha o'zim va tajribam</p>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              Salom! Men frontend dasturchiman va dizayn hamda kodlash orqali
+              g'oyalarni raqamli reallikka aylantirishni yaxshi ko'raman.
+              Dasturlashga bo'lgan qiziqishim doimiy o'rganishga va yangi
+              texnologiyalarni amalda qo'llashga undaydi.
+            </p>
+            <p>
+              Mening asosiy maqsadim – nafaqat chiroyli ko'rinadigan, balki
+              foydalanuvchilar uchun qulay va muammosiz ishlaydigan sifatli
+              veb-saytlar yaratishdir. Toza va tartibli kod yozishga, hamda
+              zamonaviy dizayn trendlariga alohida e'tibor qarataman.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <ul class="info-list">
+              <li class="info-item">
+                <span>Ism:</span>
+                <span>Azizbek</span>
+              </li>
+              <li class="info-item">
+                <span>Yo‘nalish:</span>
+                <span>Frontend Dasturchi</span>
+              </li>
+              <li class="info-item">
+                <span>Tajriba:</span>
+                <span>3 yil</span>
+              </li>
+              <li class="info-item">
+                <span>Manzil:</span>
+                <span>O'zbekiston, Toshkent</span>
+              </li>
+              <li class="info-item">
+                <span>Email:</span>
+                <span>azizbek.dev@email.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Loyihalar</h2>
+        <p class="section-subtitle reveal">So'nggi bajargan ishlari</p>
+
+        <div class="projects-grid reveal">
+          {% for project in projects %}
+          <article class="project-card">
+            <div class="project-img">
+              {% if project.image %}
+              <img src="{{ project.image.url }}" alt="{{ project.title }}" style="width:100%;height:100%;object-fit:cover;" />
+              {% else %}
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+              {% endif %}
+            </div>
+
+            <div class="project-content">
+              <h3 class="project-title">{{ project.title }}</h3>
+              <p class="project-desc">{{ project.description }}</p>
+
+              <div class="project-tech">
+                {% for tech in project.tech_list %}
+                <span class="tech-tag">{{ tech }}</span>
+                {% endfor %}
+              </div>
+
+              <div class="project-links">
+                <a href="{{ project.demo_url|default:'#' }}">Demo</a>
+                <a href="{{ project.github_url|default:'#' }}">Github</a>
+              </div>
+            </div>
+          </article>
+          {% empty %}
+          <p>Hozircha loyihalar qo'shilmagan.</p>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title reveal">Xizmatlar</h2>
+        <p class="section-subtitle reveal">Mijozlar uchun taklif etadigan yechimlar</p>
+
+        <div class="services-grid reveal">
+          {% for service in services %}
+          <article class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">{{ service.title }}</h3>
+            <p class="service-desc">{{ service.description }}</p>
+          </article>
+          {% empty %}
+          <p>Hozircha xizmatlar qo'shilmagan.</p>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Bog‘lanish</h2>
+        <p class="section-subtitle reveal">Loyihani muhokama qilish uchun menga yozing</p>
+
+        <div class="contact-grid reveal">
+          <div class="contact-info">
+            <div class="contact-intro">
+              <span class="contact-badge">Hamkorlik uchun ochiqman</span>
+              <h3>Keling, loyihangizni birga boshlaymiz</h3>
+              <p>
+                Sizga zamonaviy landing page, portfolio yoki biznes sayti kerak
+                bo‘lsa, menga yozing. Odatda qisqa vaqt ichida javob beraman va
+                loyiha uchun aniq taklif beraman.
+              </p>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Telefon</h4>
+                <p>+998 90 123 45 67</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Email</h4>
+                <p>hello@dasturchi.uz</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <h4>Telegram</h4>
+                <p>@dasturchi_dev</p>
+              </div>
+            </div>
+
+            <div class="contact-points">
+              <div class="contact-point">Tezkor javob</div>
+              <div class="contact-point">Zamonaviy dizayn</div>
+              <div class="contact-point">Responsive yechim</div>
+              <div class="contact-point">Toza kod</div>
+              <div class="contact-point">Soddalashtirilgan UX</div>
+            </div>
+          </div>
+
+          <div class="contact-form-container">
+            <form id="contact-form" class="contact-form" method="POST" action="{% url 'index' %}">
+              {% csrf_token %}
+              <div class="form-group">
+                <label for="name" class="form-label">Ism</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Ismingizni kiriting"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Email manzilingiz"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Xabar</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control"
+                  placeholder="Xabaringizni yozing..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">
+                Xabarni yuborish
+              </button>
+
+              {% if messages %}
+              {% for message in messages %}
+              <div class="form-message show {{ message.tags }}">{{ message }}</div>
+              {% endfor %}
+              {% endif %}
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="https://github.com/your_username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+
+        <a href="https://linkedin.com/in/your_username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+
+        <a href="https://leetcode.com/your_username" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+          <svg width="22" height="22" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none">
+            <path
+              d="M38.2 12.4L53.8 28a6 6 0 0 1 0 8.5L38.2 52.1"
+              stroke="#FFA116"
+              stroke-width="7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M24.8 8.5L9.2 24.1a12 12 0 0 0 0 17l15.6 15.6"
+              stroke="#111111"
+              stroke-width="7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M24 32h24"
+              stroke="#B0B0B0"
+              stroke-width="7"
+              stroke-linecap="round"
+            />
+          </svg>
+        </a>
+
+        <a href="https://t.me/your_username" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </a>
+      </div>
+
+
+
+
+      <p class="copyright">
+        &copy; <span id="current-year"></span> Dasturchi. Barcha huquqlar himoyalangan.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
